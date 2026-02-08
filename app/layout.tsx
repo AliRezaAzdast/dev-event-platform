@@ -2,6 +2,9 @@ import type { Metadata } from "next";
 import { martianMonoFont, schibstedGroteskFont } from "@/lib/fonts";
 import LightRays from "@/components/LightRays";
 import "./globals.css";
+import Navbar from "@/components/Navbar";
+
+
 
 export const metadata: Metadata = {
   title: "DevEvent",
@@ -18,6 +21,7 @@ export default function RootLayout({
       <body
         className={`${martianMonoFont.variable} ${schibstedGroteskFont.variable} min-h-screen antialiased`}
       >
+        <Navbar />
         <div className="absolute inset-0 top-0 z-[-1] min-h-screen">
           <LightRays
             raysOrigin="top-center"
